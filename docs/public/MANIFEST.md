@@ -6,8 +6,8 @@ It is regenerated automatically by GitHub Actions on every push to main that tou
 Published at: `https://greenwh.github.io/battle-book/MANIFEST.md`
 Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/public/MANIFEST.md`
 
-**Last updated:** 2026-11-15 22:17:20 UTC
-**Last commit:** `d549709`
+**Last updated:** 2026-11-15 22:17:39 UTC
+**Last commit:** `6945fda`
 
 ## Deployed Pages
 
@@ -312,6 +312,7 @@ Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/publ
 ## Recent Deployment History
 
 ```
+6945fda Add Tundra Trek Choices page to Dawn Academy
 d549709 chore: regenerate MANIFEST.md [skip manifest]
 40b8d13 Rebrand Ice Kings to Ember Glow: Ember Battle Book
 4224cca chore: regenerate MANIFEST.md [skip manifest]
@@ -321,5 +322,4 @@ d636c51 Foundry Battle: exact building values from map; Central Transit Station 
 8c5d8f7 chore: regenerate MANIFEST.md [skip manifest]
 387a60f Winter Siege: October 2026 rules — 5/6 Hearts, slower Morale decay, practical wall, third-event confirmations; Foundry Battle: add battlefield map
 bf688d9 chore: regenerate MANIFEST.md [skip manifest]
-03a30a4 Merge branch 'rebrand-ice-kings'
 ```

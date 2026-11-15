@@ -8,11 +8,24 @@ search: false
 
 A log of every meaningful site update. Helps readers spot stale info and see what's new.
 
+## November 2026
+
+### Tundra Trek Choices
+
+- **New page:** [Tundra Trek Choices](/strategy/dawn-academy/tundra-trek-choices) in the Dawn Academy section. It lists 43 Tundra Trek encounters with the Books of Knowledge and Expert Sigils recorded for each choice, from first-hand play.
+- Rewards are Books of Knowledge, sometimes with Expert Sigils. Most encounters pay **50** Books on one choice and **30** on the other. A few pay 100, 200, or Sigils only.
+- Twenty choices are still untested and marked as such. The table will grow as they are recorded.
+- Linked from the [Trek Guide](/strategy/dawn-academy/trek-guide) and the [Dawn Academy Hub](/strategy/dawn-academy/).
+
+### Correction — alliance tag
+
+- The October rebrand entry below gave Ember Glow the tag EmB. Ember Glow is **EmG**. EmB is Ember Lights.
+
 ## October 2026
 
 ### Rebrand — Ember Glow
 
-- Ice Kings (KNG) merged with Ember Lights and is now **Ember Glow (EmB)**, a subordinate alliance of Ember Lights. The site is now the **Ember Battle Book**.
+- Ice Kings (KNG) merged with Ember Lights (EmB) and is now **Ember Glow (EmG)**, a subordinate alliance of Ember Lights. The site is now the **Ember Battle Book**.
 - New landing image, Open Graph share image, favicon, and app/PWA icons (the merged fire-and-ice banner). Brand color moved from ice blue to ember orange.
 - **New Member Orientation** replaced with the generic version: the alliance rank tier system (R1–R5, earning R3) is removed because the two alliances rank differently.
 - Content is otherwise unchanged.

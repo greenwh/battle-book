@@ -6,8 +6,8 @@ It is regenerated automatically by GitHub Actions on every push to main that tou
 Published at: `https://greenwh.github.io/battle-book/MANIFEST.md`
 Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/public/MANIFEST.md`
 
-**Last updated:** 2026-11-15 22:17:39 UTC
-**Last commit:** `6945fda`
+**Last updated:** 2026-12-19 00:44:34 UTC
+**Last commit:** `bcede0f`
 
 ## Deployed Pages
 
@@ -64,6 +64,7 @@ Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/publ
 - `/strategy/dawn-academy/resources` — resources.md
 - `/strategy/dawn-academy/trek-guide` — trek-guide.md
 - `/strategy/dawn-academy/tundra-trek-choices` — tundra-trek-choices.md
+- `/strategy/fc6` — fc6.md
 - `/strategy/fire-crystal` — fire-crystal.md
 - `/strategy/furnace` — furnace.md
 - `/strategy/gear/ascension-empowerment` — ascension-empowerment.md
@@ -159,6 +160,7 @@ Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/publ
             { text: 'Research (Technology)', link: '/strategy/research' },
             { text: 'Furnace 20→30', link: '/strategy/furnace' },
             { text: 'Fire Crystal (FC1→FC10)', link: '/strategy/fire-crystal' },
+            { text: 'FC6 Readiness', link: '/strategy/fc6' },
             { text: 'Crystal Laboratory', link: '/strategy/crystal-laboratory' },
             { text: 'Wish Station', link: '/strategy/wish-station' },
             { text: 'War Academy (T11)', link: '/strategy/war-academy' },
@@ -312,6 +314,8 @@ Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/publ
 ## Recent Deployment History
 
 ```
+bcede0f FC6 Readiness page; Crazy Joe Gen 5 rewrite; FC cost and Super Refinement corrections; Furnace 20-30 table relabel; SvS FC6 items; Chief Gear/Charm tweaks
+3c4103c chore: regenerate MANIFEST.md [skip manifest]
 6945fda Add Tundra Trek Choices page to Dawn Academy
 d549709 chore: regenerate MANIFEST.md [skip manifest]
 40b8d13 Rebrand Ice Kings to Ember Glow: Ember Battle Book
@@ -320,6 +324,4 @@ d636c51 Foundry Battle: exact building values from map; Central Transit Station 
 6f995c8 chore: regenerate MANIFEST.md [skip manifest]
 8a4b22d Gen 5 update: Hector, Norah, Gwen hero pages; Gareth promoted to available; Nora->Norah spelling fix
 8c5d8f7 chore: regenerate MANIFEST.md [skip manifest]
-387a60f Winter Siege: October 2026 rules — 5/6 Hearts, slower Morale decay, practical wall, third-event confirmations; Foundry Battle: add battlefield map
-bf688d9 chore: regenerate MANIFEST.md [skip manifest]
 ```

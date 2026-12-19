@@ -175,7 +175,7 @@ The bear has fixed HP and no counter triangle, so maximize lethality.
 Pre-Gen 8 balance point: some infantry to absorb hits and stabilize lancer/marksman skill triggers.
 
 ::: warning Generation-sensitive
-**Pre-Gen 8 (covers most servers including State 4104):** Keep at least 5,000 infantry in the lead march as a safety floor. The 0% lancer can stretch to 15–20% if your lancer lethality is close to marksman.
+**Pre-Gen 8 (covers most servers including State 4105):** Keep at least 5,000 infantry in the lead march as a safety floor. The 0% lancer can stretch to 15–20% if your lancer lethality is close to marksman.
 
 **Gen 8+:** Push to 0/15/85 or pure 0/10/90 for lead. Joiners shift to 10/15/75 as marksman lethality pulls ahead.
 :::

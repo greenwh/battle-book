@@ -1,6 +1,6 @@
 # Battle Book — Claude Code Guide
 
-VitePress static site. Whiteout Survival game reference for State 4104. Live at **https://greenwh.github.io/battle-book/**. Content is Markdown; auto-deploys to GitHub Pages via GitHub Actions on every push to `main`.
+VitePress static site. Whiteout Survival game reference for State 4105. Live at **https://greenwh.github.io/battle-book/**. Content is Markdown; auto-deploys to GitHub Pages via GitHub Actions on every push to `main`.
 
 ---
 

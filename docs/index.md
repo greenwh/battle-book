@@ -1,15 +1,14 @@
 ---
-title: Ember Battle Book
-description: Whiteout Survival reference for State 4104 and beyond — events, heroes, combat, and strategy.
+title: Player Foundational Guide
+description: Whiteout Survival reference for State 4105 and beyond — events, heroes, combat, and strategy.
 layout: home
 
 hero:
-  name: Ember
-  text: Battle Book
+  name: Player Foundational Guide
   tagline: A reference manual for Whiteout Survival players. Events, heroes, combat, and strategy — verified, mobile-first, and updated.
   image:
-    src: /ember.jpg
-    alt: Ember Lights and Ember Glow armies meet in a frozen battlefield, joined by a merged fire-and-ice snowflake banner
+    src: /shaggy.jpg
+    alt: Shaggy, a smiling white yeti in a red scarf, gives a thumbs-up beside a stone sign reading Safe, Happy, Growing, with snowflake banners and an ice castle behind
   actions:
     - theme: brand
       text: Browse Events
@@ -61,7 +60,7 @@ features:
 
 ## What this is
 
-A reference site for active Whiteout Survival players, built and maintained by State 4104. Public access — anyone can read, link, or share.
+A reference site for active Whiteout Survival players, built and maintained by State 4105. Public access — anyone can read, link, or share.
 
 Every page follows the same structure: at-a-glance summary, mechanics, day-by-day or phase-by-phase breakdown, common mistakes, quick reference card. Find what you need, do the thing, get back to the game.
 

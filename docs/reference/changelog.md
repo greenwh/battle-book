@@ -10,6 +10,12 @@ A log of every meaningful site update. Helps readers spot stale info and see wha
 
 ## December 2026
 
+### Rebrand — Player Foundational Guide
+
+- The site is now the **Player Foundational Guide**, for State 4105. The Ember Lights / Ember Glow branding is retired.
+- New landing image: **Shaggy** — Safe · Happy · Growing. New Open Graph share image with Shaggy. Favicon, nav logo and app/PWA icons are now an ice-blue snowflake. Brand color moved from ember orange back to ice blue.
+- The web address is unchanged.
+
 ### FC6 Readiness, Crazy Joe, and cost corrections
 
 - **New page:** [FC6 Readiness](/strategy/fc6). What changes when a state opens FC6: Refined Fire Crystals from the **FC5-1** step, the weekly Super Refinement routine (20 refines right after the Sunday-night reset, then one half-price refine a day — about 42 Refined Fire Crystals for 540 Fire Crystals), the four look-alike Fire Crystal items, the Refined Fire Crystal budget to reach Furnace FC7 and FC8, Steel planning for War Academy research, and SvS Day 1 timing.

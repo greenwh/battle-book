@@ -1,7 +1,7 @@
 {
-  "name": "Ember Battle Book",
-  "short_name": "Battle Book",
-  "description": "Whiteout Survival reference for State 4104 and beyond — events, heroes, combat, and strategy.",
+  "name": "Player Foundational Guide",
+  "short_name": "Player Guide",
+  "description": "Whiteout Survival reference for State 4105 and beyond — events, heroes, combat, and strategy.",
   "start_url": "/battle-book/",
   "scope": "/battle-book/",
   "display": "standalone",

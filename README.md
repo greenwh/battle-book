@@ -1,8 +1,8 @@
-# Ember Battle Book
+# Player Foundational Guide
 
 A reference website for Whiteout Survival players. Live at **https://greenwh.github.io/battle-book/**
 
-Maintained by State 4104. Public access — anyone can read, link, or share.
+Maintained by State 4105. Public access — anyone can read, link, or share.
 
 ---
 
@@ -109,7 +109,7 @@ Found an error or want a new guide? [Open an issue](https://github.com/greenwh/b
 
 ## Credits
 
-Content authored by Bill (alliance leader, State 4104) with research and writing assistance from Claude. Sources cross-referenced against community guides at wostools.net, whiteoutsurvival.wiki, allclash.com, OneChilledGamer, and BlueStacks, plus official Helpshift documentation.
+Content authored by Bill (alliance leader, State 4105) with research and writing assistance from Claude. Sources cross-referenced against community guides at wostools.net, whiteoutsurvival.wiki, allclash.com, OneChilledGamer, and BlueStacks, plus official Helpshift documentation.
 
 The game is owned by Century Games. This is an independent fan reference site — not affiliated with the developers.
 

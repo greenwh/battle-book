@@ -6,8 +6,8 @@ It is regenerated automatically by GitHub Actions on every push to main that tou
 Published at: `https://greenwh.github.io/battle-book/MANIFEST.md`
 Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/public/MANIFEST.md`
 
-**Last updated:** 2026-12-19 00:44:34 UTC
-**Last commit:** `bcede0f`
+**Last updated:** 2026-12-19 00:46:37 UTC
+**Last commit:** `113216d`
 
 ## Deployed Pages
 
@@ -298,7 +298,7 @@ Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/publ
     },
 
     footer: {
-      message: 'Ember Battle Book · Whiteout Survival reference · Best information available — verify against in-game changes.',
+      message: 'Player Foundational Guide · State 4105 · Whiteout Survival reference · Best information available — verify against in-game changes.',
       copyright: 'Built with VitePress · Hosted on GitHub Pages',
     },
 
@@ -314,6 +314,8 @@ Source at: `https://raw.githubusercontent.com/greenwh/battle-book/main/docs/publ
 ## Recent Deployment History
 
 ```
+113216d Rebrand Ember Battle Book to Player Foundational Guide: Shaggy hero and og image, snowflake icons; ice-blue palette
+dbe52d4 chore: regenerate MANIFEST.md [skip manifest]
 bcede0f FC6 Readiness page; Crazy Joe Gen 5 rewrite; FC cost and Super Refinement corrections; Furnace 20-30 table relabel; SvS FC6 items; Chief Gear/Charm tweaks
 3c4103c chore: regenerate MANIFEST.md [skip manifest]
 6945fda Add Tundra Trek Choices page to Dawn Academy
@@ -322,6 +324,4 @@ d549709 chore: regenerate MANIFEST.md [skip manifest]
 4224cca chore: regenerate MANIFEST.md [skip manifest]
 d636c51 Foundry Battle: exact building values from map; Central Transit Station is a single building
 6f995c8 chore: regenerate MANIFEST.md [skip manifest]
-8a4b22d Gen 5 update: Hector, Norah, Gwen hero pages; Gareth promoted to available; Nora->Norah spelling fix
-8c5d8f7 chore: regenerate MANIFEST.md [skip manifest]
 ```

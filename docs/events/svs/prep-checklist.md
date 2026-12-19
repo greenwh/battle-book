@@ -22,8 +22,11 @@ All times UTC.
 ## Pre-SvS Week (when KoI appears in calendar)
 
 - [ ] Confirm SvS arrives in ~2 weeks
-- [ ] Stop spending: Fire Crystals, Refined FC, Mithril, Construction/Research/Training Speedups, Hero Shards (Mythic & Epic — hero-specific only, NOT General Shards), Lucky Chips, Stamina Cans, Essence Stones, Exclusive Gear Widgets, Chief Gear materials, Wild Marks (Common + Advanced)
+- [ ] Stop spending: Fire Crystals, Refined FC, Fire Crystal Shards, Mithril, Construction/Research/Training Speedups, Hero Shards (Mythic & Epic — hero-specific only, NOT General Shards), Lucky Chips, Stamina Cans, Essence Stones, Exclusive Gear Widgets, Chief Gear materials, Wild Marks (Common + Advanced)
 - [ ] **Don't reforge gear yet** — wait until Day 5
+- [ ] **FC6+ states:** keep your weekly Super Refinement routine going and bank the Refined FC — refine before prep, not during it
+- [ ] **FC6+:** finish the Embassy and camp your next Furnace step needs, so Day 1 can start it
+- [ ] Do Steel / Fire Crystal → Shard exchanges before Day 2 — but keep Steel for your next War Academy research nodes
 - [ ] Continue normal activity: dailies, gathering, beast hunting with normal stamina, regular training
 
 ---
@@ -31,7 +34,8 @@ All times UTC.
 ## Day 1 — Monday 00:00 UTC · City Construction
 
 - [ ] Spend Fire Crystals on building/research upgrades (2,000 pts each)
-- [ ] Use some Refined FC (30,000 pts each) — save some for Day 5
+- [ ] **Spend Refined FC on building steps (30,000 pts each)** — at FC6+ this is the biggest Day 1 line. Start a step on every free construction queue right at reset. Save some for Day 5 if a step won't fit
+- [ ] War Academy building steps at FC6+ also take Refined FC and score the same
 - [ ] Burn Construction & Research Speedups (30 pts/min)
 - [ ] Training Speedups also score 30 pts/min today — burn any you don't need for Day 4 troop completion
 - [ ] Upgrade Chief Charm (70 pts/score point)
@@ -118,6 +122,7 @@ Not prep, but useful to know:
 ## Related Guides
 
 - [SvS Overview & Strategy](/events/svs/overview)
+- [FC6 Readiness](/strategy/fc6)
 - [Troop Ratios](/troops/ratios)
 
 ---

@@ -28,13 +28,13 @@ The War Academy is not the Research Center. It does nothing for your economy. Ev
 
 | Source | Rate | Daily cap |
 | --- | --- | --- |
-| **Steel exchange** | 50,000 Steel to 1 Shard | 20 exchanges per day |
+| **Steel exchange** | 5,000 Steel to 1 Shard | 20 Shards per day (100,000 Steel) |
 | **Fire Crystal exchange** | 10 Fire Crystals to 13 Shards | ~200 Fire Crystals per day |
 | **Packs** | Varies | Purchase only |
 | **Events and exploration** | Small, irregular | — |
 
-::: warning Two source conflicts, stated honestly
-Community sources disagree on the Steel rate. Most guides give **50,000 Steel per Shard**; the community wiki lists 5,000. The higher figure matches more reports and is used throughout this page — check your own exchange screen before planning around either number.
+::: warning Steel rate settled; one source conflict left
+The exchange screen shows **5,000 Steel per Shard, up to 20 Shards a day** (observed December 2026). Many guides still give 50,000 — they are out of date or wrong.
 
 The Fire Crystal exchange cap is also reported inconsistently, as either 200 Fire Crystals or 200 Shards per day. Read your own screen.
 :::
@@ -43,6 +43,10 @@ The Fire Crystal exchange cap is also reported inconsistently, as either 200 Fir
 Fire Crystals upgrade the War Academy building itself. Shards only buy research inside it. Converting Fire Crystals early starves the building of the levels that gate the research you are buying shards for, and the final Helios node will not open until the building reaches FC5.
 
 **Building first. Shards second.** This is the single most expensive mistake available in this system.
+:::
+
+::: warning Steel runs out later
+Every War Academy research node also costs Steel — about 4 million Steel per Helios branch. The Steel exchange draws on the same Steel. Before you exchange any, keep enough for your next two planned research nodes. See [FC6 Readiness](/strategy/fc6#steel-the-shortage-that-comes-later).
 :::
 
 ## What T11 actually costs
@@ -125,10 +129,11 @@ This mirrors the discipline that already applies to Fire Crystals, Expert Sigils
 
 - [Fire Crystal (FC1 to FC10)](/strategy/fire-crystal) — the building-upgrade side of the Fire Crystal economy
 - [Crystal Laboratory](/strategy/crystal-laboratory) — refinement, and the competing claim on your Fire Crystals
+- [FC6 Readiness](/strategy/fc6) — Refined Fire Crystals, Shards, and Steel planning
 - [Research (Technology)](/strategy/research) — the Research Center, which is a separate building
 - [SvS Overview](/events/svs/overview) — the Preparation scoring days
 - [Server Timeline](/reference/server-timeline) — when the War Academy arrives
 
 ---
 
-*Last verified: September 2026 · Sources: whiteoutsurvival.wiki War Academy page, AJackOf War Academy guide, heaven-guardian.com Helios research chart and Fire Crystal guide, wosguru.com SvS scoring tables, mobi.gg War Academy guide. Shard exchange rates are reported inconsistently across sources — verify against your own exchange screen.*
+*Last verified: September 2026 · Sources: whiteoutsurvival.wiki War Academy page, AJackOf War Academy guide, heaven-guardian.com Helios research chart and Fire Crystal guide, wosguru.com SvS scoring tables, mobi.gg War Academy guide. Steel exchange rate observed in game December 2026 (5,000 Steel per Shard, 20 Shards a day); the Fire Crystal exchange cap is still reported inconsistently — verify against your own exchange screen.*

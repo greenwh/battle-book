@@ -1,235 +1,263 @@
 ---
 title: Crazy Joe
-description: Whiteout Survival's 40-minute alliance defense event. 20 waves of bandits, three Elite waves that double points, two HQ waves, and the reinforcement strategy that turns it into one of the best F2P Chief Gear material sources.
+description: Whiteout Survival's 40-minute alliance defense event. 20 waves of bandits, three online-only Elite waves, two HQ waves, the slot-1 hero rule for reinforcements, and a paste-ready instruction card for your alliance.
 ---
 
 # Crazy Joe
 
 ::: tip
-**Quick take:** 40-minute alliance defense event. 20 waves of AI bandits hit your alliance — most target individual cities, two target the Alliance HQ, three are Elite waves that only attack online players for double points. Shields don't work. The event is one of the best F2P sources of Chief Gear materials (Polishing Solution, Hardened Alloy, Design Plans). Mastering reinforcement timing and Marksman discipline is the difference between mid-tier and top scores.
+**Quick take:** 40-minute alliance defense event. 20 waves of AI bandits hit your alliance. Most waves target member cities, waves 7, 14 and 17 hit **online players only**, and waves 10 and 20 hit the **Alliance HQ only**. Points come from kills. Send all Infantry and Lancers out to reinforce at 90/10/0, keep Marksmen and your three best heroes at home, put an attack hero in slot 1 of every reinforcement march, and keep each city to four reinforcers. Don't heal until it's over. The event is one of the best free sources of Chief Gear materials.
 :::
+
+## The alliance instruction card
+
+Paste this into alliance chat before each run. It is under 500 characters, so it fits a single chat message. It works at difficulty levels in the high teens and low twenties for states on hero Generation 5 or earlier.
+
+```
+CRAZY JOE
+- Post coords before start. Offline? Send troops out anyway
+- Best 3 heroes on Barricade. Marksmen stay HOME
+- City waves: ALL infantry+lancers out, 90/10/0
+- Slot 1: Jessie, Jasser, Jeronimo, Seo-yoon, Gwen, Norah, then Sergey, Patrick
+- Max 4 per city
+- Waves 7/14/17 hit online players only: be online, reinforce online players
+- After 9 & 19 land, recall, send to HQ 90/10/0 with Jessie/Jasser
+- City lost 2x? Move troops
+- NO healing. No fires out unless near 0 defense
+```
+
+Each line is explained in the sections below.
 
 ## At a Glance
 
-- **Frequency:** Bi-weekly schedule — runs Tuesday and Thursday during weeks that feature SvS, KoI, or Hall of Chiefs (so roughly every other week, two days per active week)
-- **Duration:** ~40 minutes per event
+- **Frequency:** Runs Tuesday and Thursday in weeks that feature SvS, King of Icefield, or Hall of Chiefs — roughly every other week, two days per active week
+- **Duration:** ~40 minutes per run
 - **Eligibility:** Furnace Lv. 7+
-- **Activation:** R4 or R5 manually starts the event or schedules it; alliance must have at least one HQ built
-- **Why it matters:** Polishing Solution, Hardened Alloy, Design Plans (Chief Gear materials), Alliance Tokens, gems. One of the best F2P-friendly sources for Chief Gear progression.
+- **Activation:** R4 or R5 starts or schedules the event; the alliance needs an HQ
+- **Difficulty:** chosen at activation. Older guides list 21 levels; recent guides report levels up to **31**. Higher levels unlock as you clear lower ones
+- **Why it matters:** Polishing Solution, Hardened Alloy, Design Plans (Chief Gear materials), Alliance Tokens, gems
 
 ## How It Works
 
-Joe sends 20 waves of AI bandits at your alliance over ~40 minutes. **Shields don't work** — you can't opt out by shielding up. Only two ways to stop being attacked: lose two defenses (system stops sending waves to you) or teleport mid-event (cancels your participation in the current sequence).
+Joe sends 20 waves of AI bandits at your alliance over ~40 minutes. **Shields don't work.** You stop being a target only if your city is defeated twice, or if you teleport mid-event.
 
-You earn points by **defeating the bandits**. Two ways to score:
+You earn points by **defeating bandits**:
 
-1. **Defending your own city** — score is based on % of attackers defeated. 100% kill = max points. Even if reinforcements from allies do all the killing, you still earn full points as the city owner.
-2. **Reinforcing alliance members** — score is based on the % of attackers your troops killed relative to other reinforcers in that city.
+1. **Defending your own city** — your score is based on the percentage of attackers defeated in each wave. A defense counts once at least about half the wave is killed, and points keep rising toward a full clear. You earn your city's points even when reinforcements do the killing.
+2. **Reinforcing alliance members** — reinforcers share in the points of the city they defend, split by how much of the killing each reinforcer did.
 
-The wave breakdown:
+More kills means more points. Every choice below follows from that.
+
+### The waves
 
 | Waves | Target | Notes |
 |---|---|---|
-| 1–6 | All alliance members | Easy waves; mostly trash mobs |
-| **7** | **Online members only** | **Elite wave — double points, only targets online** |
-| 8–9 | All alliance members | Standard difficulty escalation |
-| **10** | **Alliance HQ only** | **HQ wave — coordinated reinforcement required** |
-| 11–13 | All alliance members | Difficulty ramps |
+| 1–6 | All alliance members | Easy waves |
+| **7** | **Online members only** | **Elite wave — double points** |
+| 8–9 | All alliance members | Difficulty rises |
+| **10** | **Alliance HQ only** | **HQ wave — everyone reinforces the HQ** |
+| 11–13 | All alliance members | Difficulty rises |
 | **14** | **Online members only** | **Elite wave — double points** |
-| 15–16 | All alliance members | Difficulty spikes (AI troops join the bandit army from Wave 15+) |
+| 15–16 | All alliance members | AI troops join the bandit army from Wave 15 |
 | **17** | **Online members only** | **Elite wave — double points** |
 | 18–19 | All alliance members | Final escalation |
-| **20** | **Alliance HQ only** | **HQ wave — survival focus, heaviest enemy damage** |
+| **20** | **Alliance HQ only** | **HQ wave — heaviest enemy damage** |
 
-The Elite waves (7, 14, 17) are where the points are. "From waves 7, 14, and 17 alone, each online member can earn 229,500 points just from city defense." Missing these waves by being offline is the single biggest individual-score cost in the event.
+The Elite waves are where the points are. An offline player gets nothing from them, and a march sent to an offline player during them earns zero.
 
-### Two Defeats and You're Out
+### Two defeats and you're out
 
-If you lose your city defense twice, Joe stops sending waves to you. You can't earn more individual defense points — but you can still earn points by reinforcing allies. **Don't quit when this happens.** Recall all your troops and pivot to reinforcing players who are still in the fight.
-
-### Difficulty Levels
-
-The alliance R4/R5 picks from **21 difficulty levels** at activation. Higher difficulties give better rewards but require more alliance power. Difficulty unlocks progressively — you have to clear the current level and hit point thresholds to unlock the next. Most alliances target a difficulty slightly above their current power.
+If a city is defeated twice, Joe stops attacking it. Nobody earns more points in that city. **Don't quit.** Recall your troops and reinforce someone who is still being attacked.
 
 ::: warning Best score is kept
-You can run Crazy Joe multiple times across the Tuesday and Thursday windows — only your **best score** is kept for personal milestone rewards. So a poor first attempt isn't a disaster; you can do better on your next run.
+You can run Crazy Joe on both days of an active week. Only your **best** individual score counts for personal milestone rewards. A bad first run is recoverable.
 :::
 
-## Scoring & Reward Structure
+## How Reinforcement Skills Work
 
-Three reward streams overlap:
+This is the rule that decides which hero you send.
 
-### Personal Rewards (Individual Score)
+- **Only the hero in slot 1 of your march counts**, and only that hero's **first Expedition skill**. Your other two heroes add nothing to the city you reinforce.
+- **Only four reinforcer skills activate** in a city, on top of the defending player's own heroes. When more reinforcers arrive, the higher-level skills win the four places.
+- **The city owner's heroes** on the Barricade defend with their full skills.
 
-Based on your individual point total ranking in the state. Includes:
-- **Polishing Solution** — Chief Gear upgrade material
-- **Hardened Alloy** — Chief Gear upgrade material
-- **Design Plans** — Chief Gear unlock material
-- Resource bundles
-- Smaller gem allotments
+So:
 
-### Alliance Rewards (Alliance Total)
+- **A fifth reinforcer adds troops but no skill**, and splits the kills five ways. That is why the card says **max 4 per city**.
+- **Slot 1 must be a hero whose first Expedition skill helps in combat.** Growth and gathering heroes (Zinman, Charlie, Gina and similar) in slot 1 waste one of the four places.
+- **A low-level skill loses its place** to a higher-level one. A 1–2 star Gwen or Norah may not make the four. A maxed Jessie usually will.
 
-Based on your alliance's total score vs. other alliances in the state. All members of a top-ranked alliance get tier rewards. Smaller amounts of the same items, but stacks across all members.
+### Slot 1 order
 
-### Milestone Rewards (Point Thresholds)
+Points come from kills, so damage skills go first. Pick the first hero on this list that is **not** already on your Barricade.
 
-Personal and alliance point thresholds unlock additional rewards (Alliance Tokens primarily). These are not zero-sum with rankings — even mid-tier alliances hit milestones for solid reward stacks.
+| Order | Hero | First Expedition skill at max level |
+|---|---|---|
+| 1 | **Jessie** | All troops +25% damage dealt |
+| 2 | **Jasser** | All troops +25% damage dealt |
+| 3 | **Jeronimo** | All troops +25% damage dealt |
+| 4 | **Seo-yoon** | All troops +25% Attack |
+| 5 | **Gwen** | Target takes +25% damage |
+| 6 | **Norah** | Infantry and Marksmen +15% damage dealt, −15% damage taken |
+| Fallback | **Sergey** | All troops up to 20% less damage taken |
+| Fallback | **Patrick** | All troops up to +25% Health |
 
-::: tip Best score is kept across alliance changes
-Your highest individual score is preserved even if you switch alliances mid-event-week. So if you score 2 million solo but your alliance only contributed 500k of that, then join a top alliance that scored 60M, you still receive milestone rewards based on your highest individual contribution. Don't be afraid to play hard before joining a stronger alliance.
+Gwen and Norah rank below the older heroes only because a new hero's first skill is often still low-level. If yours is maxed, it belongs higher.
+
+Sergey and Patrick protect troops but do not add kills. Use them when you have run out of attack heroes, or in a city that is close to being defeated twice.
+
+::: info Attack first is the better-supported call, not a settled one
+One Crazy Joe guide names attack-focused joiners such as Jessie for reinforcing. General garrison guides, written for PvP, put defensive heroes first. Because Crazy Joe points scale with kills, attack first is the better fit. You can check it: at a higher difficulty, find a wave where a city did not kill 100%. If its points are below a full clear, points scale with kills and attack heroes are paying.
 :::
 
 ## Phase by Phase
 
-### Pre-Event (15+ minutes before)
+### Before the start
 
-**Train troops if you're not stockpiling for SvS or another event.** Your maximum troop count is your maximum point ceiling. Use any active training boosts.
+- **Post your coordinates** in alliance chat so others can reinforce you.
+- **Can't be online?** Send all your Infantry and Lancers out to reinforce anyway, and say so in chat. Your troops still score.
+- **Put your three best heroes on the Barricade** (your city's defense lineup). They defend with full skills.
+- **Keep all Marksmen at home** for the whole event. In someone else's city they rarely act before Infantry has killed the wave.
+- **Activate buffs** — pet skills, attack and defense buffs. 30-minute and 1-hour buffs fit the event length.
+- **Pair up.** Agree with one or two members to reinforce each other. You both score in two cities instead of one.
 
-**Pre-position reinforcements.** As soon as you know who in your alliance is online and active, send marches to them. Troops sent before Wave 1 = points starting from Wave 1.
+### Waves 1–9 (city waves)
 
-**The trade-troops trick.** Coordinate with 1–2 specific alliance members to swap reinforcements before the event starts. You send all your Infantry/Lancer to them; they do the same for you. **This roughly doubles both of your scores** because you're now scoring kills in two cities instead of one.
+- **Send all Infantry and Lancers out** to reinforce other cities, set to **90% Infantry / 10% Lancer / 0% Marksman**. The game defaults to an even split — change it on every march. Infantry attacks first and takes the kills.
+- **Slot 1 from the order above.**
+- **No more than four reinforcers per city.** Spread out to cities that have few.
+- **Wave 7: be online.** Reinforce only players who are online.
 
-**Activate buffs.** Pet skills, army capacity buffs, troop attack/defense buffs — anything that increases your kill rate. The window is 40 minutes, so 30-minute and 1-hour buffs are perfect timing.
+### Waves 9 → 10 (first HQ wave)
 
-**Check your hero loadout.** Heroes use **Expedition Skills** during city defense. **Set defensive heroes as your Defense Heroes** on the barricade — Sergey, Patrick, Magnus, or other defense-skill leads.
+**After Wave 9 lands, recall everything and send it to the Alliance HQ at 90/10/0, with Jessie or Jasser in slot 1.** Wave 10 only attacks the HQ, so your city is safe during it. Your Barricade heroes can go too.
 
-### Event Start — Waves 1–6 (City Defense Mode)
+#### The HQ commander
 
-**Send out all Infantry and Lancers to reinforce allies.** Keep only Marksmen and your defense heroes at home. Marksmen are nearly useless for kill counts due to turn-based combat (Infantry engages first, often wipes the wave before Marksmen attack).
+An HQ garrison works like a rally. The **leader's whole march and all three heroes' skills count**. Joiners each add one slot-1 skill, and only four count.
 
-**Reinforce online players first.** Each wave attacks all alliance cities, so you'll be defending your own city while your sent troops are scoring kills in others' cities.
+- Name one **HQ commander** before the event: the member with the strongest account and the highest rally capacity. Name a backup.
+- The commander **sends first**, right after the wave lands, with a full 90/10/0 march and their three best heroes.
+- Everyone else joins after, with the usual slot-1 heroes.
+- **Check the HQ garrison list** once the commander has sent. Confirm they show as leader. Guides disagree on how the game picks the leader.
 
-**Don't pile too many reinforcements into one city.** When 5 players all reinforce the same target, kills get split too thin and nobody scores well. Spread support across cities that need it most.
+**After the HQ wave scores, recall and go back to reinforcing members.**
 
-### Wave 7 — Elite Wave (Online Players Only)
+### Waves 11–19
 
-**Be online.** This wave only attacks online players — being offline costs you ~10% of your potential individual score from this single wave.
+- Same as waves 1–9.
+- **Waves 14 and 17: be online, reinforce online players only.**
+- From Wave 15 the bandits hit harder. Watch for cities close to their second defeat.
 
-**Reinforce online targets.** Sent reinforcement to an offline player during Elite waves earns **zero points**. Confirm targets are online before sending.
+### Waves 19 → 20 (final HQ wave)
 
-### Waves 8–9 — Buildup to HQ
+**After Wave 19 lands, recall and send everything to the HQ at 90/10/0, Jessie or Jasser in slot 1**, with the commander leading. Wave 20 deals the most damage of the event. Points on it still scale with kills, so attack heroes still pay. If the HQ fails Wave 20 at your difficulty, try Sergey or Patrick in slot 1 next run, or drop one difficulty level.
 
-**Continue reinforcement strategy.** Adjust based on which cities are still in (haven't been defeated twice).
+### After the event
 
-**At end of Wave 9, recall everything to your home city.** This is the critical pivot. Wave 10 hits HQ in 60 seconds.
+- **Now heal.** Not before.
+- Rewards arrive the next day, around 10:00–12:00 UTC.
 
-### Wave 10 — Alliance HQ Defense
+## Troop Ratios
 
-**The captain (player with highest Rally Capacity) leads the HQ defense.** They need maximum troop count.
+**90/10/0 everywhere at low and mid difficulty** — city waves and HQ waves. Infantry engages first and gets most kills. Lancers go out when Infantry runs out.
 
-**All other members reinforce HQ immediately.** This is one of two waves where everyone converges on the same target.
+| Situation | Ratio (Inf / Lan / Mks) | Notes |
+|---|---|---|
+| City reinforcement | 90 / 10 / 0 | Every march, every city wave |
+| HQ waves 10 and 20 | 90 / 10 / 0 | Commander sends first |
+| Your own city | Marksmen + Barricade heroes only | Everything else is out reinforcing |
 
-**Wave 10 troop ratio is debated:**
-- **Source A (wos-guide.com):** Wave 10 enemies are weak. Lancers attack faster than Marksmen → ~30% Infantry / 70% Lancer / 0% Marksman to maximize kill speed.
-- **Source B (whiteoutsurvival.wiki, ldcloud, multiple guides):** 90% Infantry / 10% Lancer / 0% Marksman because Infantry engages first and lands kills before other troops act.
+**Other HQ ratios you will hear:**
 
-**The practical answer:** for most alliances, **90% Infantry / 10% Lancer** is safer and more consistent. The 30/70 strategy only outperforms when alliance Lancer power is very high *and* enemies are weak enough for Lancer speed to matter — both conditions need to be true. Default to 90/10/0.
+- **30/70 for Wave 10** (Lancers attack more often) and **60/40 for Wave 20** — from a minority of guides.
+- **Marksmen only at the HQ** — seen only at difficulties around 29–31, for Wave 20, and the guide that reports it says not to copy it blindly. No source supports Marksmen-only at the HQ at lower levels. Players like it because their Marksmen are idle at home, but convenience is not points.
 
-**After the HQ score calculates (1–2 minutes), recall all troops and resume reinforcing allies.**
+The way to settle any ratio is the battle report. Run the same difficulty twice with different ratios and compare HQ kill percentage and points. Lancers and Marksmen start to matter only around difficulty 25 and above.
 
-### Waves 11–13 — Standard Reinforcement
+## Rules That Save Points
 
-**Resume the trade-troops strategy.** Same logic as Waves 1–6.
+- **No healing during the event.** Healed troops return home and take kills away from your reinforcers. Heal after Wave 20.
+- **No fires out unless the city is near 0 defense.** This comes from alliance practice; the guides don't cover it.
+- **City lost twice? Move troops.** Recall and reinforce a city that is still in.
 
-### Wave 14 — Elite Wave
+## Difficulty
 
-Same rules as Wave 7. **Online players only, double points.** Confirm reinforcement targets are online.
+Pick a level your alliance can **finish**. A failed high level pays less than a clean lower level. Signs you are too high: cities losing their second defense before Wave 15, or the HQ failing Wave 20. Drop one level and compare alliance points.
 
-### Waves 15–16 — Difficulty Spike
+Running two time slots at different levels to fit different player groups works well. The card above is the same at both.
 
-From Wave 15 onwards, AI troops join the bandit army. Damage and kill counts increase significantly. Watch your cities — if you're starting to lose defenses, ask in alliance chat for help.
+## Scoring & Rewards
 
-### Wave 17 — Elite Wave
+### Personal rewards
 
-Same rules. **Online targets only, double points.**
+Based on your best individual score. Includes Polishing Solution, Hardened Alloy and Design Plans (Chief Gear materials), resources and gems.
 
-### Waves 18–19 — Pre-HQ Final
+### Alliance rewards
 
-**At end of Wave 19, recall everything for HQ Wave 20.**
+Based on alliance total against other alliances in the state. Smaller amounts of the same items, for every member.
 
-### Wave 20 — Alliance HQ Defense (Survival Mode)
+### Milestone rewards
 
-**Heavy infantry composition.** Wave 20 enemies deal massive damage. "The enemy damage is very high. You must use many Infantry troops to take the damage."
+Personal and alliance point thresholds pay out Alliance Tokens and more. Mid-tier alliances hit these too.
 
-**Default ratio: 90% Infantry / 10% Lancer / 0% Marksman.** No Marksmen — they get smashed without contributing.
-
-**Goal is survival, not kills.** If you can hit 50%+ kill rate while preserving HQ, you've earned the wave. Maximizing kills at the cost of losing HQ is bad math.
-
-**Captain again is the player with highest Rally Capacity.**
-
-### Post-Event (Rewards)
-
-Personal and alliance rewards arrive **the next day at ~10–12 UTC** (so Wednesday from a Tuesday event, Friday from a Thursday event).
-
-Best individual score is preserved across the day's runs.
+::: tip Best score is kept across alliance changes
+Your highest individual score is kept even if you change alliances in the same event week. Play hard before you move.
+:::
 
 ## Strategy by Player Type
 
-### F2P / Minimal Spend
+### Free-to-play / minimal spend
 
-Crazy Joe is exceptionally F2P-friendly because **you're not spending your stockpile** — you're using existing troops, no resource burn beyond healing later. Three priorities:
+Crazy Joe costs you nothing but healing afterward. Three habits decide your score:
 
-1. **Be online for Elite waves (7, 14, 17).** This is non-negotiable for individual score.
-2. **Master the trade-troops trick.** Pair with one reliable alliance member every event. Doubles your effective score.
-3. **Don't heal during the event.** Healed troops return to your city and reduce kill share for reinforcers. Wait until after Wave 20.
+1. **Be online for waves 7, 14 and 17.**
+2. **Reinforce every city wave** with all Infantry and Lancers, slot 1 from the order.
+3. **Don't heal until the end.**
 
-The event scales with troop count, not with spending. F2P alliance members can be top contributors with active play and good coordination.
+### Light spender
 
-### Light Spender
+Pet skills and short attack buffs add kill rate. Not a major spend.
 
-Pet refreshes (if Crazy Joe falls during a pet-buff window) and small attack/defense buffs marginally increase kill rate. Not a major investment lane.
+### Heavy spender
 
-### Heavy Spender
-
-Pre-event troop training packs to add another batch of T11/T10 troops before the event. Speedups to heal up between Tuesday and Thursday runs. Optional event reward boost packs add some materials per event but aren't transformative.
-
-The honest answer: Crazy Joe rewards organization and coordination far more than spending. "An organized alliance running difficulty level 15 will outperform a disorganized whale alliance attempting level 21."
+Extra troops raise your ceiling. But organization beats spending here: a well-run alliance at a level it can finish outscores a disorganized stronger one at a level it can't.
 
 ## Common Mistakes
 
-1. **Healing troops during the event.** Healed troops return to your city and steal kills from reinforcers, lowering everyone's score. Heal AFTER Wave 20.
-
-2. **Sending Marksmen to reinforce.** Turn-based combat means Marksmen rarely act before the wave is dead. Marksmen contribute almost zero kills. Leave them at home.
-
-3. **Piling 5+ reinforcers into one city.** Kills split thin, nobody scores well. Distribute reinforcements across cities that need help.
-
-4. **Reinforcing offline players during Elite waves.** Elite waves (7, 14, 17) only attack online targets. Sending reinforcements to an offline player = 0 points from that march.
-
-5. **Forgetting to recall before HQ waves.** If your troops are still away in another city when Wave 10 or 20 hits, they're wasted on those waves. Recall at the end of Wave 9 and Wave 19.
-
-6. **Running default troop loadouts (33/33/33).** The game defaults to 33/33/33 ratios. **Manually set 90/10/0** for reinforcement marches.
-
-7. **Quitting after losing your city twice.** "Two defeats and you're out" only stops Joe from attacking *you*. You can still reinforce allies for points until the event ends.
-
-8. **Setting growth heroes (Zinman, Charlie) as Defense Heroes.** Defense heroes use **Expedition Skills** during city defense. Make sure your defense slot is your strongest defensive Expedition skill (Sergey, Patrick, Magnus, etc.) — not a hero whose first skill is for hero growth or non-combat utility.
-
-9. **Letting your alliance R5 pick a difficulty that's too high.** Failed events earn worse rewards than successful events at lower difficulty. "Focus on completing all waves rather than reaching for impossible difficulty tiers you can't sustain."
-
-10. **Trying to attack the spawning bandit camp.** You can't. The camp is invulnerable. Joe only attacks; you only defend.
+1. **Healing during the event.** Healed troops take kills from your reinforcers. Heal after Wave 20.
+2. **Sending Marksmen to reinforce.** They rarely act before Infantry clears the wave.
+3. **A growth hero in slot 1.** Zinman, Charlie, Gina and similar waste one of the city's four skill places.
+4. **Five or more reinforcers in one city.** The fifth adds no skill and splits the kills.
+5. **Reinforcing offline players on waves 7, 14 or 17.** Zero points.
+6. **Not recalling after waves 9 and 19.** Troops away in other cities miss the HQ waves.
+7. **Leaving marches at the default even split.** Set 90/10/0 every time.
+8. **Quitting after your city is defeated twice.** You can still score by reinforcing.
+9. **No named HQ commander.** The leader's full lineup defends the HQ. Make sure it is your strongest account.
+10. **Choosing a level you can't finish.** A clean lower level pays more.
 
 ## Quick Reference
 
 | Action | Why |
 |---|---|
-| **Send all Infantry and Lancers to reinforce allies** | Marksmen don't get kills in turn-based combat |
-| Keep Marksmen and best defense heroes at home | Defense heroes provide Expedition Skill buffs |
-| **Trade troops with 1–2 alliance partners** | Doubles your effective score |
-| **Be online for Waves 7, 14, 17** | Elite waves = double points, online only |
-| Spread reinforcements across cities, don't pile up | Too many defenders = split kills |
-| **Recall all troops at end of Wave 9 for HQ Wave 10** | Failure to pivot loses major HQ points |
-| Wave 10 ratio: 90% Infantry / 10% Lancer / 0% Marksman | Safe default; survival-focused |
-| Wave 20 ratio: same — 90/10/0, survival mode | High enemy damage; Infantry tanks |
-| **DO NOT heal troops during the event** | Healed troops steal kills from reinforcers |
-| Lost defense twice → recall, pivot to reinforcing | Eliminated from receiving waves but not from scoring |
-| Best individual score is kept across runs | A poor first run is recoverable |
+| **All Infantry + Lancers out, 90/10/0** | Infantry attacks first and takes the kills |
+| Marksmen and 3 best heroes stay home | Marksmen don't score as reinforcers; Barricade heroes defend with full skills |
+| **Slot 1: Jessie, Jasser, Jeronimo, Seo-yoon, Gwen, Norah, then Sergey, Patrick** | Only slot 1's first Expedition skill counts |
+| **Max 4 reinforcers per city** | Only four reinforcer skills activate |
+| **Online for 7, 14, 17; reinforce online players** | Online-only waves, double points |
+| **After 9 and 19 land: recall, HQ 90/10/0, Jessie/Jasser** | HQ-only waves; commander sends first |
+| City defeated twice → move troops | That city earns no more points |
+| **No healing; no fires out unless near 0 defense** | Healing steals kills; fire rule is alliance practice |
+| Best score is kept | A bad run is recoverable |
 
 ## Related Guides
 
-- [Bear Trap](/events/bear-trap) — similar alliance PvE coordination, but offensive instead of defensive
-- [Troop Ratios](/troops/ratios) — full reference for HQ defense (90/10/0) and other compositions
-- [SvS Overview](/events/svs/overview) — Crazy Joe runs during SvS prep weeks, so timing overlaps
+- [Rally Mechanics](/combat/rally-mechanics) — the top-4 joiner skill rule that also applies to garrisons
+- [Garrison Captain](/combat/garrison-captain) — who leads a garrison and why
+- [Troop Ratios](/troops/ratios) — compositions for every activity
+- [Bear Trap](/events/bear-trap) — the other alliance PvE event, offensive instead of defensive
+- [SvS Overview](/events/svs/overview) — Crazy Joe runs in SvS prep weeks
 
 ---
 
-*Last verified: April 2026 · Sources: whiteoutsurvival.wiki Crazy Joe page, wos-guide.com Crazy Joe analysis (Feb 2026), midgardtimes ultimate Crazy Joe guide (Feb 2026), ajackof.com Crazy Joe guide (Oct 2025), ldplayer.net Crazy Joe guide (March 2026), ldcloud.net Crazy Joe guide (Aug 2025), onechilledgamer Crazy Joe guide (Jan 2025), gamingdeputy Crazy Joe complete guide (Jan 2026). Mechanics confirmed against post-Jan 2026 patch state. Wave 10 troop ratio disagreement between sources flagged honestly.*
+*Last verified: December 2026 · Sources: whiteoutsurvival.wiki Crazy Joe page (90% Infantry / 10% Lancer, recall after waves 9 and 19); whiteoutsurvival.app and mone.gg Crazy Joe guides (2026: difficulty up to 31, attack-focused reinforcement joiners, Lancers and Marksmen scoring only at difficulty 25–31, HQ ratio variants); heaven-guardian rally and garrison guides and lootbar rally-joiner guide (slot-1 first Expedition skill, four joiner skills); heaven-guardian Gen 5 hero and Norah guides (Gwen, Norah first skills); earlier sources retained from the April 2026 version (wos-guide.com, midgardtimes, ajackof, ldplayer, ldcloud, onechilledgamer, gamingdeputy). The fire rule and the four-per-city limit come from alliance practice and the skill cap; no guide states them directly. Attack versus defense in slot 1 is not settled between sources.*

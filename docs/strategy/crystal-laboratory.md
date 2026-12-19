@@ -87,9 +87,9 @@ Since the August 2026 update, the **Overview → Daily** tab shows remaining Cry
 
 ## Super Refinement
 
-Super Refinement is a different operation with a different currency. Instead of resources into Fire Crystals, it converts **Fire Crystals into Refined Fire Crystals** — the material that gates every FC6 and higher upgrade.
+Super Refinement is a different operation with a different currency. Instead of resources into Fire Crystals, it converts **Fire Crystals into Refined Fire Crystals** — the material every building step from **FC5-1** onward needs.
 
-**It unlocks at FC6.** Below that, this section is preparation, not practice.
+**It opens when your state opens the FC6 bracket** (published estimate: around Day 315) — not when your own Furnace reaches FC6. A player still at FC5 can refine, and should: the first Refined Fire Crystal cost is the FC5-1 step.
 
 **The structure:**
 
@@ -97,17 +97,25 @@ Super Refinement is a different operation with a different currency. Instead of 
 - Those 100 are split into **five tiers of 20**. Each tier costs more Fire Crystals per Refined Fire Crystal than the tier before it.
 - **Once per day, the first Super Refinement of that day is half price**, at whatever tier you currently occupy.
 
+| Refines this week | Fire Crystals per refine | Average Refined FC per refine | Fire Crystals per Refined FC |
+| --- | --- | --- | --- |
+| 1–20 | 20 | 1.45 | ~13.8 |
+| 21–40 | 50 | 2.15 | ~23.3 |
+| 41–60 | 100 | 3.18 | ~31.5 |
+| 61–80 | 130 | 3.44 | ~37.8 |
+| 81–100 | 160 | 3.71 | ~43.1 |
+
 ### The design punishes rushing
 
 Read those three rules together and the intent is clear. Someone who blitzes all 100 refinements in two days spends most of them in the expensive upper tiers and collects two half-price discounts. Someone who spreads the same 100 across seven days collects seven discounts and spends longer in the cheap tiers.
 
 **The 100/week cap is a ceiling, not a target.** Treating it as a quota you must fill is how F2P accounts convert a large Fire Crystal reserve into a small Refined Fire Crystal pile at the worst possible rate.
 
-**The F2P pattern:** refine a steady daily number, always taking the half-price first refine, and let the tier climb slowly. If a specific upgrade needs a burst, take the burst — but understand you are paying a premium for the speed.
+**The F2P pattern:** do exactly **20** refines on the first day of the refining week, clearing the cheapest tier. Then do **one** half-price refine on each other day, which lands in the second tier at 25 Fire Crystals instead of 50. That is about **540 Fire Crystals for about 42 Refined Fire Crystals** a week. If a specific upgrade needs a burst, push into refines 21–40 — but understand you are paying a premium for the speed. The weekly count resets Sunday night, US time (observed) — do the 20 right after it. See [FC6 Readiness](/strategy/fc6) for what the Refined Fire Crystals are for.
 
 ## Strategy by Player Type
 
-**Free-to-play.** Slots 1–3 daily without exception. Slots 4–5 when income allows. Treat 6–8 as a rare surplus dump. On Super Refinement, take the daily half-price refine and little else — the discount is the entire value proposition.
+**Free-to-play.** Slots 1–3 daily without exception. Slots 4–5 when income allows. Treat 6–8 as a rare surplus dump. On Super Refinement, do the cheap first 20 once a week and the daily half-price refine — that pair is the best value in the system.
 
 **Minimal spend (VIP only).** Same as F2P. Nothing in the Lab is purchasable, which makes it one of the few systems where a VIP-only account is on equal footing with a spender. Consistency is the whole edge.
 
@@ -135,6 +143,7 @@ Read those three rules together and the intent is clear. Someone who blitzes all
 | **Stop at 3–5 on ordinary days** | Slot 6 costs ten times slot 1 for the same 2.1 crystals |
 | **Save slots 6–8 for full warehouses** | Only worth it when resources have nowhere better to go |
 | **Skip entirely before a big upgrade** | FC construction costs dwarf anything the Lab returns |
+| **Do the first 20 Super Refinements each week** | The cheapest tier: ~14 Fire Crystals per Refined Fire Crystal |
 | **Take the half-price Super Refinement daily** | Once per day, does not bank, and it is the whole edge |
 | **Never treat 100/week as a quota** | Tier costs climb; the last twenty are the worst value |
 | **Check Overview → Daily for remaining attempts** | Makes the Lab part of a daily sweep instead of a memory test |
@@ -148,4 +157,4 @@ Read those three rules together and the intent is clear. Someone who blitzes all
 
 ---
 
-*Last verified: August 2026 · Sources: whiteoutsurvival.wiki Crystal Laboratory and Refinement pages, heaven-guardian.com Fire Crystal guide (August 2026), Century Games update notes (August 17, 2026) for the Overview Daily tab, plus direct observation of an FC3 account on a Gen 2 state. The slot-gating table is published community data that conflicts with that observation — the conflict is noted in the page rather than resolved. Verify against your own Lab panel.*
+*Last verified: December 2026 (Super Refinement) · Sources: wos.h5joy-games.com Fire Crystal refinement planner (March 2026) for the Super Refinement cost ladder and weekly plans; Super Refinement opening with the state's FC6 bracket observed in play (December 2026); whiteoutsurvival.wiki Crystal Laboratory and Refinement pages, heaven-guardian.com Fire Crystal guide (August 2026), Century Games update notes (August 17, 2026) for the Overview Daily tab, plus direct observation of an FC3 account on a Gen 2 state. The slot-gating table is published community data that conflicts with that observation — the conflict is noted in the page rather than resolved. Verify against your own Lab panel.*

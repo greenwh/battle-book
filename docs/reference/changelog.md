@@ -8,6 +8,19 @@ search: false
 
 A log of every meaningful site update. Helps readers spot stale info and see what's new.
 
+## December 2026
+
+### FC6 Readiness, Crazy Joe, and cost corrections
+
+- **New page:** [FC6 Readiness](/strategy/fc6). What changes when a state opens FC6: Refined Fire Crystals from the **FC5-1** step, the weekly Super Refinement routine (20 refines right after the Sunday-night reset, then one half-price refine a day — about 42 Refined Fire Crystals for 540 Fire Crystals), the four look-alike Fire Crystal items, the Refined Fire Crystal budget to reach Furnace FC7 and FC8, Steel planning for War Academy research, and SvS Day 1 timing.
+- **Crazy Joe rewritten** for hero Generation 5 and earlier. A paste-ready alliance instruction card, the slot-1 rule (only the first hero's first Expedition skill counts, and only four reinforcer skills per city), a slot-1 order led by attack heroes, an HQ commander section, and 90/10/0 for city and HQ waves. Magnus (Gen 9) removed from the defense advice. Difficulty levels now run to 31.
+- **Super Refinement unlock corrected.** It opens when the **state** opens FC6, not when your own Furnace reaches FC6. Fire Crystal and Crystal Laboratory pages updated.
+- **Fire Crystal costs.** Observed in game: Furnace FC5 → FC6 at **1,000 Fire Crystals / 50 Refined Fire Crystals** (published 900 / 60) and each troop camp at **450 / 20** (published 405 / 25). Tables, totals and the CSV now use the observed tiers. Command Center and Infirmary FC6/FC7 Refined Fire Crystals corrected to 12 / 18. Tier structure corrected to five steps per tier.
+- **Furnace 20→30 table corrected.** Every row was labeled one level too high, which paired each Furnace level with the wrong camp. Added a prerequisite table: each Furnace level needs the Embassy and one other building at the level below.
+- **War Academy Steel exchange settled:** 5,000 Steel per Shard, up to 20 Shards a day (observed). The 50,000 figure in many guides is wrong.
+- **SvS prep:** FC6 items added to the overview and checklist — Refined Fire Crystals on Day 1, refining and Shard exchanges done before prep, Steel kept for War Academy research.
+- **Chief Gear and Charms:** gear pieces kept within one level, worked Infantry → Marksman → Lancer within each level; charms at Levels 5–6 ordered by the troop type you field.
+
 ## November 2026
 
 ### Tundra Trek Choices

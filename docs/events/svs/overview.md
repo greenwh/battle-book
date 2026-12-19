@@ -63,7 +63,7 @@ Two reliable signals:
 
 You don't need to hold everything. Daily activities (dailies, gathering, beast hunting, regular training) are fine.
 
-**Hold for SvS:** Fire Crystals, Refined Fire Crystals, Construction/Research/Training Speedups, Mithril, Hero Shards (Mythic & Epic — hero-specific only, not General Shards), Lucky Chips, Stamina Cans, Wild Marks (Common and Advanced), Essence Stones, Exclusive Gear Widgets, Chief Gear materials.
+**Hold for SvS:** Fire Crystals, Refined Fire Crystals, Fire Crystal Shards, Construction/Research/Training Speedups, Mithril, Hero Shards (Mythic & Epic — hero-specific only, not General Shards), Lucky Chips, Stamina Cans, Wild Marks (Common and Advanced), Essence Stones, Exclusive Gear Widgets, Chief Gear materials.
 
 </Callout>
 
@@ -98,10 +98,14 @@ The system pairs your state with an enemy state. Cross-state borders are closed 
 
 Spend Fire Crystals on building/research upgrades. Use Construction and Research Speedups. Upgrade Chief Charm. **At 16:00 UTC, send gathering marches** so they return early in Day 2 for that day's gathering points.
 
+**From FC6, Day 1 is your biggest day.** Refined Fire Crystals score 30,000 points each — fifteen Fire Crystals' worth. One Furnace FC5-x step is worth about 700,000 points from its crystals alone. Refine on your normal weekly routine in the weeks before prep, not during it. Finish the Embassy and camp your next step needs ahead of time, and start a step on every free construction queue at the Day 1 reset. See [FC6 Readiness](/strategy/fc6#svs-prep-at-fc6).
+
 ### Preparation Phase — Day 2 (Tuesday 00:00 UTC)
 **Basic Skills Up · 24 hours**
 
 Day 2 is Research Day. Spend banked **Fire Crystal Shards** on [War Academy](/strategy/war-academy) research — 1,000 points each, and the single most overlooked scoring line on this day. Spend **Expert Sigils** (6,000 points each) and Books of Knowledge. Then Mythic Hero Shards first, then Epic, then Rare. Lucky Wheel spins. Collect gathering rewards as marches return. If you have a Training Capacity Enhance boost (+200% capacity, 2hr), use it now and time a big training batch to **finish on Day 4**.
+
+Do any Steel or Fire Crystal → Shard exchanges **before** Day 2 starts, so the Shards are ready. Keep enough Steel for your next War Academy research nodes — Steel runs short later.
 
 ### Preparation Phase — Day 3 (Wednesday 00:00 UTC)
 **Beast Slay · 24 hours**
@@ -289,12 +293,14 @@ The **Supreme President** is a single role created when the Attacker (the state 
 
 6. **Forgetting to collect prep rewards before 10:00 UTC Saturday.** Prep rewards are time-gated; uncollected = forfeited.
 
+7. **Refining or exchanging during prep instead of before it.** Super Refinement and the Shard exchanges turn one item into another; the points come when you spend the result. Convert in the weeks before, spend on the scoring day.
+
 ## Quick Reference
 
 | Phase | Key action |
 |---|---|
 | Pre-SvS week | Stop spending stockpile items |
-| Day 1 (Mon) | Fire Crystals, speedups, Chief Charm |
+| Day 1 (Mon) | Refined Fire Crystals (FC6+), Fire Crystals, speedups, Chief Charm |
 | Day 2 (Tue) | Fire Crystal Shards (War Academy research), Expert Sigils, Hero Shards (Mythic first), Lucky Wheel |
 | Day 3 (Wed) | START Polar Terror rallies, solo high-level beasts |
 | Day 4 (Thu) | **MITHRIL.** Promote troops. |
@@ -309,8 +315,9 @@ The **Supreme President** is a single role created when the Attacker (the state 
 ## Related Guides
 
 - [SvS Prep Checklist](/events/svs/prep-checklist) — interactive day-by-day to-do list
+- [FC6 Readiness](/strategy/fc6) — Refined Fire Crystal, Shard and Steel planning for prep
 - [Troop Ratios](/troops/ratios) — recommended compositions for SvS castle attack and defense
 
 ---
 
-*Last verified: May 2026 · Sources: In-game Rules and Phases screens (May 2026 SVS event), Helpshift official rules, whiteoutsurvival.wiki, wostools.net SvS calculator, community consensus from r/WhiteoutSurvival and major Discord servers. Patch reference: October 22, 2025 castle battle rule change (5h battle / 2.5h win).*
+*Last verified: May 2026 (FC6 additions December 2026) · Sources: In-game Rules and Phases screens (May 2026 SVS event), Helpshift official rules, whiteoutsurvival.wiki, wostools.net SvS calculator, community consensus from r/WhiteoutSurvival and major Discord servers. Patch reference: October 22, 2025 castle battle rule change (5h battle / 2.5h win).*

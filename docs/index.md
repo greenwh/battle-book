@@ -73,6 +73,9 @@ Every page follows the same structure: at-a-glance summary, mechanics, day-by-da
 
 ## Recently updated
 
+- **FC6 Readiness** — Refined Fire Crystals from FC5-1, the weekly Super Refinement routine, Shards, and Steel planning
+- **Crazy Joe** — rewritten for Generation 5: slot-1 heroes, four reinforcers per city, HQ commander, and a paste-ready alliance card
+- **Cost corrections** — Fire Crystal tables, Super Refinement unlock, and the Furnace 20→30 prerequisite table
 - **Fire Crystal Age** — Crystal Laboratory refinement strategy and the new Wish Station
 - **Winter Siege** — new event guide for the monthly alliance Stronghold battle: Star and Heart scoring, Morale decay, Warden appointment rules, attack budgets, and the stronghold attack path
 - **Chief Charms rewritten** — cost-per-Charm-Design table, why Levels 1–4 are the best spend on the account, and why the Level 11 material-exchange push is a late-account move rather than a starting move

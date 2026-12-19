@@ -34,7 +34,7 @@ This is the critical mechanic that most players miss:
 
 The set bonus checks your **lowest-quality piece**. If five pieces are Epic quality but one is Rare, your set bonus is Rare-tier across the board.
 
-**Consequence:** Craft all 6 pieces before enhancing any single one. Keep all pieces within 1–2 quality levels. A single laggard piece caps your entire set bonus.
+**Consequence:** Craft all 6 pieces before enhancing any single one. Keep every piece within one level of the others. A single laggard piece caps your entire set bonus.
 
 ## Quality Tiers
 
@@ -56,6 +56,8 @@ Two consequences for a younger state. First, the ceiling above you is higher tha
 2. **Marksman (Ring + Cane)** — damage output, benefits your DPS hero
 3. **Lancer (Helmet + Watch)** — balanced buffs, benefits your Lancer
 4. **Raise all 6 to uniform quality** — set bonus is more valuable than any single piece
+
+Work in that order within each level — Infantry, then Marksman, then Lancer — and then repeat it for the next level. Lancer comes last but should never fall more than one level behind.
 
 ## Enhancement Materials
 
@@ -91,4 +93,4 @@ At Furnace 25 you unlock Chief Charms — three slots on each gear piece that ad
 
 ---
 
-*Last verified: August 2026 · Sources: wos-buff-strategy-roadmap.md § System 5 and § System 6, wos-buff-strategy-tab-spec.md chief-gear items, Century Games update notes (August 17, 2026) for the Legendary T6 cap raise*
+*Last verified: December 2026 · Sources: wos-buff-strategy-roadmap.md § System 5 and § System 6, wos-buff-strategy-tab-spec.md chief-gear items, Century Games update notes (August 17, 2026) for the Legendary T6 cap raise*

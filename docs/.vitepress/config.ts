@@ -84,6 +84,7 @@ export default defineConfig({
             { text: 'Research (Technology)', link: '/strategy/research' },
             { text: 'Furnace 20→30', link: '/strategy/furnace' },
             { text: 'Fire Crystal (FC1→FC10)', link: '/strategy/fire-crystal' },
+            { text: 'FC6 Readiness', link: '/strategy/fc6' },
             { text: 'Crystal Laboratory', link: '/strategy/crystal-laboratory' },
             { text: 'Wish Station', link: '/strategy/wish-station' },
             { text: 'War Academy (T11)', link: '/strategy/war-academy' },
